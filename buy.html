@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ZMBOT — Pick a plan</title>
-<meta name="description" content="ZMBOT Cloud — pick a plan and check out via Stripe. From $119/mo. 7-day free dry-run trial included.">
+<meta name="description" content="ZMBOT Cloud — new sign-ups are paused. Join the waiting list at no cost.">
 <meta name="robots" content="noindex,follow">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23000'/><text x='3' y='24' font-size='22' font-family='monospace' font-weight='bold' fill='%23ff8c00'>Z</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -147,7 +147,7 @@ h1{font-family:var(--sans);font-size:36px;font-weight:800;color:var(--bright);le
 @keyframes agreeshake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
 
 /* gate buy buttons until agreed */
-body:not(.policy-agreed) .plan-btn,
+body:not(.policy-agreed) .plan-btn:not(.waitlist),
 body:not(.policy-agreed) .standalone-btn{
   opacity:.45;pointer-events:none;filter:grayscale(.5);
 }
@@ -182,21 +182,21 @@ body[data-lang="ru"] [data-i18n="ru"]{display:revert}
   <section class="hero">
 
     <div class="trial-badge">
-      <span data-i18n="en">🛡 7-day free dry-run trial included</span>
-      <span data-i18n="sr">🛡 7 dana besplatnog dry-run trial-a uključeno</span>
-      <span data-i18n="ru">🛡 7 дней бесплатного dry-run trial включены</span>
+      <span data-i18n="en">⏸ New sign-ups are paused</span>
+      <span data-i18n="sr">⏸ Nove prijave su pauzirane</span>
+      <span data-i18n="ru">⏸ Новые подключения приостановлены</span>
     </div>
 
     <h1>
-      <span data-i18n="en">Pick a plan, start in minutes</span>
-      <span data-i18n="sr">Izaberi paket, kreni za par minuta</span>
-      <span data-i18n="ru">Выберите тариф, начните за пару минут</span>
+      <span data-i18n="en">Join the waiting list</span>
+      <span data-i18n="sr">Prijavi se na listu čekanja</span>
+      <span data-i18n="ru">Запишитесь в лист ожидания</span>
     </h1>
 
     <p class="hero-sub">
-      <span data-i18n="en">Same bot on every plan — <strong>27 markets, full feature set</strong>. Only difference: how long you commit.</span>
-      <span data-i18n="sr">Isti bot na svim paketima — <strong>27 tržišta, pun set funkcija</strong>. Razlika je samo koliko se vezuješ.</span>
-      <span data-i18n="ru">На всех тарифах один и тот же бот — <strong>27 рынков, полный набор функций</strong>. Отличается только срок подписки.</span>
+      <span data-i18n="en"><strong>We are not taking new payments at the moment.</strong> Join the waiting list at no cost and we will write to you when new bots can be set up again. The plans below are shown for information.</span>
+      <span data-i18n="sr"><strong>Trenutno ne primamo nove uplate.</strong> Prijavi se na listu čekanja, bez troškova, i javićemo ti se kada ponovo budemo mogli da podešavamo nove botove. Paketi ispod su prikazani informativno.</span>
+      <span data-i18n="ru"><strong>Сейчас мы не принимаем новые платежи.</strong> Запишитесь в лист ожидания, это бесплатно, и мы напишем Вам, когда снова сможем подключать новых ботов. Тарифы ниже приведены для информации.</span>
     </p>
 
   </section>
@@ -229,10 +229,10 @@ body[data-lang="ru"] [data-i18n="ru"]{display:revert}
         <span data-i18n="sr">$119 / mesec</span>
         <span data-i18n="ru">$119 / месяц</span>
       </div>
-      <a class="plan-btn" href="https://buy.stripe.com/6oUfZg0WC7a10zbgjnbAs00" target="_blank" rel="noopener">
-        <span data-i18n="en">Subscribe →</span>
-        <span data-i18n="sr">Pretplati se →</span>
-        <span data-i18n="ru">Оформить →</span>
+      <a class="plan-btn waitlist" href="mailto:zoran@miljak.me?subject=ZMBOT%20Cloud%20waiting%20list">
+        <span data-i18n="en">Join the waiting list →</span>
+        <span data-i18n="sr">Na listu čekanja →</span>
+        <span data-i18n="ru">В лист ожидания →</span>
       </a>
     </div>
 
@@ -259,10 +259,10 @@ body[data-lang="ru"] [data-i18n="ru"]{display:revert}
         <span data-i18n="sr">Uštedi $60 u odnosu na mesečno</span>
         <span data-i18n="ru">Экономия $60 относительно помесячной</span>
       </div>
-      <a class="plan-btn" href="https://buy.stripe.com/bJe5kC7l051T6Xz3wBbAs01" target="_blank" rel="noopener">
-        <span data-i18n="en">Subscribe →</span>
-        <span data-i18n="sr">Pretplati se →</span>
-        <span data-i18n="ru">Оформить →</span>
+      <a class="plan-btn waitlist" href="mailto:zoran@miljak.me?subject=ZMBOT%20Cloud%20waiting%20list">
+        <span data-i18n="en">Join the waiting list →</span>
+        <span data-i18n="sr">Na listu čekanja →</span>
+        <span data-i18n="ru">В лист ожидания →</span>
       </a>
     </div>
 
@@ -284,10 +284,10 @@ body[data-lang="ru"] [data-i18n="ru"]{display:revert}
         <span data-i18n="sr">Uštedi $180 u odnosu na mesečno</span>
         <span data-i18n="ru">Экономия $180 относительно помесячной</span>
       </div>
-      <a class="plan-btn" href="https://buy.stripe.com/5kQ28qcFk7a11Df7MRbAs02" target="_blank" rel="noopener">
-        <span data-i18n="en">Subscribe →</span>
-        <span data-i18n="sr">Pretplati se →</span>
-        <span data-i18n="ru">Оформить →</span>
+      <a class="plan-btn waitlist" href="mailto:zoran@miljak.me?subject=ZMBOT%20Cloud%20waiting%20list">
+        <span data-i18n="en">Join the waiting list →</span>
+        <span data-i18n="sr">Na listu čekanja →</span>
+        <span data-i18n="ru">В лист ожидания →</span>
       </a>
     </div>
 
@@ -309,10 +309,10 @@ body[data-lang="ru"] [data-i18n="ru"]{display:revert}
         <span data-i18n="sr">Uštedi $480 u odnosu na mesečno</span>
         <span data-i18n="ru">Экономия $480 относительно помесячной</span>
       </div>
-      <a class="plan-btn" href="https://buy.stripe.com/aFafZg5cS7a1gy96INbAs03" target="_blank" rel="noopener">
-        <span data-i18n="en">Subscribe →</span>
-        <span data-i18n="sr">Pretplati se →</span>
-        <span data-i18n="ru">Оформить →</span>
+      <a class="plan-btn waitlist" href="mailto:zoran@miljak.me?subject=ZMBOT%20Cloud%20waiting%20list">
+        <span data-i18n="en">Join the waiting list →</span>
+        <span data-i18n="sr">Na listu čekanja →</span>
+        <span data-i18n="ru">В лист ожидания →</span>
       </a>
     </div>
 
@@ -384,14 +384,14 @@ body[data-lang="ru"] [data-i18n="ru"]{display:revert}
   <!-- ── NEXT STEP ── -->
   <div class="next-step">
     <div class="next-step-title">
-      <span data-i18n="en">After you check out</span>
-      <span data-i18n="sr">Posle plaćanja</span>
-      <span data-i18n="ru">После оплаты</span>
+      <span data-i18n="en">How the waiting list works</span>
+      <span data-i18n="sr">Kako radi lista čekanja</span>
+      <span data-i18n="ru">Как работает лист ожидания</span>
     </div>
     <p>
-      <span data-i18n="en">Send me your <strong>Telegram handle</strong> on Telegram so I can provision your bot. Within an hour you'll get a welcome email with your dashboard URL and setup link.</span>
-      <span data-i18n="sr">Pošalji mi <strong>Telegram handle</strong> na Telegram da bih ti napravio bota. Za sat vremena dobijaš welcome email sa dashboard URL-om i setup linkom.</span>
-      <span data-i18n="ru">Отправьте мне Ваш <strong>Telegram handle</strong> в Telegram, чтобы я развернул Вашего бота. В течение часа Вы получите welcome email с URL дашборда и ссылкой на setup.</span>
+      <span data-i18n="en">Send an email or a Telegram message and name the plan you are interested in. <strong>No payment is taken now.</strong> We will write to you when new bots can be set up again.</span>
+      <span data-i18n="sr">Pošalji email ili poruku na Telegram i navedi paket koji te zanima. <strong>Sada se ništa ne naplaćuje.</strong> Javićemo ti se kada ponovo budemo mogli da podešavamo nove botove.</span>
+      <span data-i18n="ru">Напишите на email или в Telegram и укажите тариф, который Вас интересует. <strong>Сейчас оплата не взимается.</strong> Мы напишем Вам, когда снова сможем подключать новых ботов.</span>
     </p>
     <a class="tg-link" href="https://t.me/iam3m" target="_blank" rel="noopener">
       <span data-i18n="en">💬 Message Zoran on Telegram</span>
@@ -451,7 +451,7 @@ body[data-lang="ru"] [data-i18n="ru"]{display:revert}
   // ── REFUND POLICY AGREEMENT GATE ───────────────
   const chk = document.getElementById('policyAgreeChk');
   const agreeBox = document.getElementById('policyAgree');
-  const buyBtns = document.querySelectorAll('.plan-btn, .standalone-btn');
+  const buyBtns = document.querySelectorAll('.plan-btn:not(.waitlist), .standalone-btn');
 
   function setAgreed(v){
     body.classList.toggle('policy-agreed', v);
